@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/ben/src/altirraqt/.claude/check-plan.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
